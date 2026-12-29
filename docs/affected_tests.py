@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import ast
 import contextlib
+import cProfile
 import importlib
 import json
 import os
@@ -89,6 +90,7 @@ class Recorder(gallery_cache._Recorder):
             raise pytest.UsageError(
                 f"--affected needs {source.package} from {self.prefix}, not {found}"
             )
+        self._profile = cProfile.Profile(subcalls=False, builtins=False)
         self._modules = 0
         self._caches: list = []
 
@@ -139,19 +141,27 @@ class Recorder(gallery_cache._Recorder):
             sys.monitoring.set_events(self.TOOL, sys.monitoring.events.PY_START if on else 0)
             if on:
                 sys.monitoring.restart_events()
-        else:  # slower, but the tests to run are chosen as precisely
+        else:  # in C: a Python callback on every call makes the tests several times slower
+            self._profile.disable()
+            for entry in self._profile.getstats():
+                if not isinstance(entry.code, str):
+                    self._on_call(entry.code, 0)
+            self._profile.clear()
             threading.setprofile(self._on_profile if on else None)
-            sys.setprofile(self._on_profile if on else None)
+            if on:
+                self._profile.enable()
 
     @contextlib.contextmanager
     def recording(self) -> Iterator[Seen]:
         outer, was_active = self.seen, self.active
+        self._watch(False)  # what ran until now belongs to the outer span
         self.seen = Seen()
         self.files = self.seen.files  # where the gallery's audit hook puts them
         self._watch(True)
         try:
             yield self.seen
         finally:
+            self._watch(False)
             outer.add(self.seen)
             self.seen, self.files = outer, outer.files
             self._watch(was_active)
