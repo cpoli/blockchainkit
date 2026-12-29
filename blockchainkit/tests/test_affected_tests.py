@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 DOCS = Path(__file__).resolve().parents[2] / "docs"
-if not (DOCS / "affected_tests.py").is_file():
+if not (DOCS / "affected_tests.py").is_file():  # pragma: no cover - not in a wheel
     pytest.skip("needs the source tree", allow_module_level=True)
 
 FILES = {
@@ -156,6 +156,15 @@ def test_nothing_changed_runs_nothing(tree):
     (tree / "toykit/tests/test_b.py").unlink()
     assert run(tree) == (0, A)
     assert run(tree) == (0, set())
+
+
+def test_the_plugins_own_tests_run_only_when_changed(tree):
+    own = tree / "toykit/tests/test_gallery_cache.py"
+    (tree / "toykit/tests/test_b.py").rename(own)
+    assert run(tree) == (0, A | FIXTURE | ALWAYS)
+    assert run(tree) == (0, set())
+    edit(tree, "toykit/tests/test_gallery_cache.py", '"-c", ""', '"-c", "1"')
+    assert run(tree) == (0, FIXTURE | ALWAYS)
 
 
 @pytest.mark.parametrize(
