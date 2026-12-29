@@ -8,6 +8,9 @@ from importlib.metadata import version as _dist_version
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
+
+import gallery_cache  # noqa: E402  (docs/gallery_cache.py)
 
 
 def _release():
@@ -416,6 +419,9 @@ sphinx_gallery_conf = {
     "abort_on_example_error": True,
     "image_scrapers": ("matplotlib",),
     "capture_repr": (),
+    # Records what each example runs, so that only a change to it reruns the example.
+    "reset_modules": ("matplotlib", "seaborn", "gallery_cache.trace"),
+    "reset_modules_order": "both",
     # Lets ".. minigallery::" (used throughout docs/source/history/) resolve.
     "backreferences_dir": "gen_modules/backreferences",
     "doc_module": ("blockchainkit",),
@@ -522,8 +528,11 @@ def _grouped_grid(link_fn):
 
 
 def _write(path: Path, text: str):
+    # An unchanged file keeps its modification time, or Sphinx rebuilds every page using it.
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text)
+    path.write_text(text, encoding="utf-8")
 
 
 def _generate_subpackage_docs(app):
@@ -588,5 +597,8 @@ def _homepage_at_site_root(app, pagename, templatename, context, doctree):
 
 def setup(app):
     app.connect("builder-inited", _generate_subpackage_docs)
+    # Before sphinx-gallery (priority 500) decides which examples to skip.
+    app.connect("builder-inited", gallery_cache.refresh, priority=100)
+    app.connect("build-finished", gallery_cache.save_mtimes)
     # After the theme and sphinxext-opengraph have set their own URLs.
     app.connect("html-page-context", _homepage_at_site_root, priority=900)

@@ -1,5 +1,6 @@
-# Minimal makefile for Sphinx documentation. Warnings are errors, and
-# sphinx-gallery re-executes every examples/*/*/plot_*.py.
+# Minimal makefile for Sphinx documentation. Warnings are errors. Only the new
+# examples, and those whose code changed, are executed (see gallery_cache.py).
+# To run them all again, delete source/api/gallery first.
 
 SPHINXOPTS    ?= -W --keep-going
 SPHINXBUILD   ?= sphinx-build
