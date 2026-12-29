@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.571928Z",
+      "created": "2026-12-29T04:52:38.573239Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.654596Z",
+      "last_modified": "2026-12-29T04:52:38.573239Z",
       "mimetype": null,
       "name": "plot_01_coin_flipping.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/commitments/plot_01_coin_flipping.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.572127Z",
+      "created": "2026-12-29T04:52:38.573367Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.654843Z",
+      "last_modified": "2026-12-29T04:52:38.573367Z",
       "mimetype": null,
       "name": "plot_02_pedersen.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/commitments/plot_02_pedersen.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-10-24T12:25:05.572127Z",
+  "created": "2026-12-29T04:52:41.410050Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-10-24T12:25:05.572127Z",
+  "last_modified": "2026-12-29T04:52:41.410312Z",
   "mimetype": null,
   "name": "commitments",
   "path": "jupyterlite_contents/api/gallery/crypto/commitments",

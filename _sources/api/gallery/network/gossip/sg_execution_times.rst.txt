@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.643** total execution time for 3 files **from api/gallery/network/gossip**:
+**00:01.235** total execution time for 3 files **from api/gallery/network/gossip**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_network_gossip_plot_02_rumor_spreading.py` (``plot_02_rumor_spreading.py``)
-     - 00:01.409
+     - 00:01.070
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_gossip_plot_01_epidemic_algorithms.py` (``plot_01_epidemic_algorithms.py``)
-     - 00:00.163
+     - 00:00.116
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_gossip_plot_03_reliable_broadcast.py` (``plot_03_reliable_broadcast.py``)
-     - 00:00.071
+     - 00:00.048
      - 0.0

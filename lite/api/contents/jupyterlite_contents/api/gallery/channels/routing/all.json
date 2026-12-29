@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.563185Z",
+      "created": "2026-12-29T04:52:38.568448Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.644480Z",
+      "last_modified": "2026-12-29T04:52:38.568448Z",
       "mimetype": null,
       "name": "plot_01_balance_probing.ipynb",
       "path": "jupyterlite_contents/api/gallery/channels/routing/plot_01_balance_probing.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-10-24T12:25:05.563185Z",
+  "created": "2026-12-29T04:52:41.400902Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-10-24T12:25:05.563185Z",
+  "last_modified": "2026-12-29T04:52:41.400970Z",
   "mimetype": null,
   "name": "routing",
   "path": "jupyterlite_contents/api/gallery/channels/routing",

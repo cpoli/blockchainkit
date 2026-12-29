@@ -149,7 +149,7 @@ A worked solution is in :doc:`/exercises/wallets`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 4.008 seconds)
+   **Total running time of the script:** (0 minutes 3.333 seconds)
 
 
 .. _sphx_glr_download_api_gallery_wallets_stretching_plot_02_scrypt_memory_hardness.py:

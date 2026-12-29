@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.577475Z",
+      "created": "2026-12-29T04:52:38.576280Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.658175Z",
+      "last_modified": "2026-12-29T04:52:38.576280Z",
       "mimetype": null,
       "name": "plot_02_schellingcoin_oracle.ipynb",
       "path": "jupyterlite_contents/api/gallery/economics/coordination/plot_02_schellingcoin_oracle.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.577282Z",
+      "created": "2026-12-29T04:52:38.576172Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.658059Z",
+      "last_modified": "2026-12-29T04:52:38.576172Z",
       "mimetype": null,
       "name": "plot_01_schelling_focal_points.ipynb",
       "path": "jupyterlite_contents/api/gallery/economics/coordination/plot_01_schelling_focal_points.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-10-24T12:25:05.577475Z",
+  "created": "2026-12-29T04:52:41.415859Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-10-24T12:25:05.577475Z",
+  "last_modified": "2026-12-29T04:52:41.416223Z",
   "mimetype": null,
   "name": "coordination",
   "path": "jupyterlite_contents/api/gallery/economics/coordination",

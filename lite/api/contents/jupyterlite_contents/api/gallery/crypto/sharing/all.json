@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.575334Z",
+      "created": "2026-12-29T04:52:38.575024Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.656777Z",
+      "last_modified": "2026-12-29T04:52:38.575024Z",
       "mimetype": null,
       "name": "plot_02_feldman_vss.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/sharing/plot_02_feldman_vss.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.575138Z",
+      "created": "2026-12-29T04:52:38.574903Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.656651Z",
+      "last_modified": "2026-12-29T04:52:38.574903Z",
       "mimetype": null,
       "name": "plot_01_secret_sharing.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/sharing/plot_01_secret_sharing.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-10-24T12:25:05.575334Z",
+  "created": "2026-12-29T04:52:41.413219Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-10-24T12:25:05.575334Z",
+  "last_modified": "2026-12-29T04:52:41.413547Z",
   "mimetype": null,
   "name": "sharing",
   "path": "jupyterlite_contents/api/gallery/crypto/sharing",

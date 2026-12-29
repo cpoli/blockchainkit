@@ -151,7 +151,7 @@ A worked solution is in :doc:`/exercises/privacy`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.096 seconds)
+   **Total running time of the script:** (0 minutes 0.055 seconds)
 
 
 .. _sphx_glr_download_api_gallery_privacy_analysis_plot_01_k_anonymity_anonymity_sets.py:

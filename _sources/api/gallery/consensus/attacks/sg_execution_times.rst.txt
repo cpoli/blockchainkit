@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.553** total execution time for 3 files **from api/gallery/consensus/attacks**:
+**00:02.154** total execution time for 3 files **from api/gallery/consensus/attacks**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_consensus_attacks_plot_01_gamblers_ruin.py` (``plot_01_gamblers_ruin.py``)
-     - 00:01.335
+     - 00:01.181
      - 0.0
    * - :ref:`sphx_glr_api_gallery_consensus_attacks_plot_02_double_spend.py` (``plot_02_double_spend.py``)
-     - 00:01.066
+     - 00:00.856
      - 0.0
    * - :ref:`sphx_glr_api_gallery_consensus_attacks_plot_03_selfish_mining.py` (``plot_03_selfish_mining.py``)
-     - 00:00.152
+     - 00:00.117
      - 0.0

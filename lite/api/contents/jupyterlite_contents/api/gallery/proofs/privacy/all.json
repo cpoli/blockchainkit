@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-10-24T12:25:05.592181Z",
+      "created": "2026-12-29T04:52:38.584376Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-10-24T12:25:02.673790Z",
+      "last_modified": "2026-12-29T04:52:38.584376Z",
       "mimetype": null,
       "name": "plot_01_zerocash.ipynb",
       "path": "jupyterlite_contents/api/gallery/proofs/privacy/plot_01_zerocash.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-10-24T12:25:05.592181Z",
+  "created": "2026-12-29T04:52:41.433487Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-10-24T12:25:05.592181Z",
+  "last_modified": "2026-12-29T04:52:41.433555Z",
   "mimetype": null,
   "name": "privacy",
   "path": "jupyterlite_contents/api/gallery/proofs/privacy",
