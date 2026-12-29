@@ -15,7 +15,7 @@ blockchainkit is a Python toolkit for learning and teaching how blockchains
 work, from the one-time pad to Ethereum's gas. Each idea is followed from its
 history and mathematics to a small, typed, inspectable implementation, a
 figure, and an experiment you can change. Every subpackage's documentation
-walks through the field's breakthroughs in historical order, 120 of them in
+walks through the field's breakthroughs in historical order, 199 of them in
 all, each linked to the code and the gallery example that reproduce it.
 
 ![A Merkle proof, Nakamoto's double-spend probabilities, and a Lamport space-time diagram, all drawn with blockchainkit](https://raw.githubusercontent.com/cpoli/blockchainkit/main/docs/source/_static/images/readme_hero.png)
@@ -24,7 +24,7 @@ all, each linked to the code and the gallery example that reproduce it.
   hash collisions at the birthday bound, watch a fork undo a payment, mine
   selfishly, eclipse a node, drain a DAO-style contract, take over a
   Parity wallet, and sandwich a swap, in a few lines each.
-- **For instructors:** seven subpackages, one consistent API, 121 gallery
+- **For instructors:** twelve subpackages, one consistent API, 201 gallery
   examples (each downloadable as a notebook or runnable in the browser),
   exercise pages with worked solutions, and cross-cutting tutorials.
 - **Honest about its limits:** tiny keys, variable-time arithmetic and
@@ -190,10 +190,26 @@ figures are regenerated with `python docs/make_readme_figure.py` and
 `python docs/make_readme_subpackage_figures.py`. See
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-blockchainkit belongs to a family of teaching toolkits with the same
-architecture: [mathematicskit](https://github.com/cpoli/mathematicskit),
-[physicskit](https://github.com/cpoli/physicskit) and
-[chemistrykit](https://github.com/cpoli/chemistrykit).
+## Related toolkits
 
-MIT license; see [LICENSE](LICENSE). To cite blockchainkit, see
-[CITATION.cff](CITATION.cff).
+blockchainkit belongs to a family of Python toolkits for learning and teaching,
+built the same way:
+
+- [chemistrykit](https://github.com/cpoli/chemistrykit) -- computational chemistry
+- [earthsciencekit](https://github.com/cpoli/earthsciencekit) -- Earth-system science
+- [engineeringkit](https://github.com/cpoli/engineeringkit) -- computational engineering
+- [financialkit](https://github.com/cpoli/financialkit) -- quantitative finance
+- [mathematicskit](https://github.com/cpoli/mathematicskit) -- computational mathematics
+- [physicskit](https://github.com/cpoli/physicskit) -- computational physics
+- [tbkit](https://github.com/cpoli/tbkit) -- tight-binding models, band topology and quantum transport
+
+## Citation
+
+If you use blockchainkit in your research, please cite it; see
+[CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own
+DOI; version 0.3.0 is
+[10.5281/zenodo.23617941](https://doi.org/10.5281/zenodo.23617941).
+
+## License
+
+MIT -- see [LICENSE](LICENSE).
