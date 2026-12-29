@@ -28,8 +28,8 @@ pre-commit install
 ruff check .
 ruff format --check .
 mypy
-pytest --cov=blockchainkit --cov-branch --cov-report=term-missing
-pytest --doctest-modules blockchainkit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --cov=blockchainkit --cov-branch --cov-report=term-missing
+pytest -n auto --dist worksteal --doctest-modules blockchainkit --ignore-glob="*/tests/*"
 cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest && cd ..
 python -m build
 ```

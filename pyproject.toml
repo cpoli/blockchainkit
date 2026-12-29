@@ -52,7 +52,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=7", "pytest-cov>=4", "hypothesis>=6"]
+test = ["pytest>=7", "pytest-cov>=4", "pytest-xdist>=3.2", "hypothesis>=6"]
 docs = [
   "sphinx>=7",
   "pydata-sphinx-theme>=0.15",

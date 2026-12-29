@@ -21,12 +21,12 @@ ruff check .
 ruff format .
 
 # unit tests: must stay at 100% statement and branch coverage
-pytest -q --cov=blockchainkit --cov-branch --cov-report=term-missing
+pytest -q -n auto --dist worksteal --cov=blockchainkit --cov-branch --cov-report=term-missing
 pytest blockchainkit/vm/tests
 pytest blockchainkit/vm/tests/test_vm.py::test_binary_semantics -q
 
 # docstring examples
-pytest --doctest-modules blockchainkit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --doctest-modules blockchainkit --ignore-glob="*/tests/*"
 
 # type check (strict, blocking in CI)
 mypy

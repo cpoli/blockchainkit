@@ -177,8 +177,8 @@ Open it in Colab using the badge above.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-pytest --cov=blockchainkit --cov-branch          # 100% statement and branch coverage, enforced
-pytest --doctest-modules blockchainkit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --cov=blockchainkit --cov-branch  # 100% statement and branch coverage, enforced
+pytest -n auto --dist worksteal --doctest-modules blockchainkit --ignore-glob="*/tests/*"
 ruff check . && ruff format --check .
 mypy                                              # strict
 cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest
