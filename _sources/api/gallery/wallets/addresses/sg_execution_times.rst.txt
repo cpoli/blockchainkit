@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.497** total execution time for 3 files **from api/gallery/wallets/addresses**:
+**00:00.469** total execution time for 3 files **from api/gallery/wallets/addresses**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_wallets_addresses_plot_02_bech32_addresses.py` (``plot_02_bech32_addresses.py``)
-     - 00:00.345
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_wallets_addresses_plot_03_bech32m_checksum_flaw.py` (``plot_03_bech32m_checksum_flaw.py``)
-     - 00:00.097
+     - 00:00.309
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_addresses_plot_01_base58check_addresses.py` (``plot_01_base58check_addresses.py``)
-     - 00:00.055
+     - 00:00.098
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_wallets_addresses_plot_03_bech32m_checksum_flaw.py` (``plot_03_bech32m_checksum_flaw.py``)
+     - 00:00.062
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.515** total execution time for 4 files **from api/gallery/privacy/amounts**:
+**00:00.502** total execution time for 4 files **from api/gallery/privacy/amounts**:
 
 .. container::
 
@@ -32,15 +32,15 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_privacy_amounts_plot_03_ringct.py` (``plot_03_ringct.py``)
-     - 00:00.154
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_amounts_plot_02_confidential_transactions.py` (``plot_02_confidential_transactions.py``)
-     - 00:00.141
+     - 00:00.134
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_amounts_plot_04_mimblewimble.py` (``plot_04_mimblewimble.py``)
-     - 00:00.111
+     - 00:00.130
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_amounts_plot_03_ringct.py` (``plot_03_ringct.py``)
+     - 00:00.122
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_amounts_plot_01_zerocoin.py` (``plot_01_zerocoin.py``)
-     - 00:00.109
+     - 00:00.114
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.191** total execution time for 3 files **from api/gallery/network/events**:
+**00:00.327** total execution time for 3 files **from api/gallery/network/events**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
+   * - :ref:`sphx_glr_api_gallery_network_events_plot_03_vector_clocks.py` (``plot_03_vector_clocks.py``)
+     - 00:00.139
+     - 0.0
    * - :ref:`sphx_glr_api_gallery_network_events_plot_02_lamport_clocks.py` (``plot_02_lamport_clocks.py``)
-     - 00:00.079
+     - 00:00.120
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_events_plot_01_discrete_event_simulation.py` (``plot_01_discrete_event_simulation.py``)
-     - 00:00.060
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_events_plot_03_vector_clocks.py` (``plot_03_vector_clocks.py``)
-     - 00:00.051
+     - 00:00.068
      - 0.0

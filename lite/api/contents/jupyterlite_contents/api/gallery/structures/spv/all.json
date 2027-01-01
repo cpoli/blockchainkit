@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T07:12:43.903518Z",
+      "created": "2027-01-01T11:49:12.730082Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T07:12:43.903518Z",
+      "last_modified": "2027-01-01T11:49:09.179940Z",
       "mimetype": null,
       "name": "plot_01_light_clients.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/spv/plot_01_light_clients.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T07:12:49.866810Z",
+  "created": "2027-01-01T11:49:12.730082Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T07:12:49.866900Z",
+  "last_modified": "2027-01-01T11:49:12.730082Z",
   "mimetype": null,
   "name": "spv",
   "path": "jupyterlite_contents/api/gallery/structures/spv",

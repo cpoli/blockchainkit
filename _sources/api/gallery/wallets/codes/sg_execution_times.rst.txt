@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.495** total execution time for 2 files **from api/gallery/wallets/codes**:
+**00:00.321** total execution time for 2 files **from api/gallery/wallets/codes**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_wallets_codes_plot_02_verhoeff_check_digit.py` (``plot_02_verhoeff_check_digit.py``)
-     - 00:00.330
+     - 00:00.186
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_codes_plot_01_bch_codes.py` (``plot_01_bch_codes.py``)
-     - 00:00.165
+     - 00:00.135
      - 0.0

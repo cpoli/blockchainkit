@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T07:12:43.903710Z",
+      "created": "2027-01-01T11:49:12.730531Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T07:12:43.903710Z",
+      "last_modified": "2027-01-01T11:49:09.180217Z",
       "mimetype": null,
       "name": "plot_01_sparse_merkle.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/state/plot_01_sparse_merkle.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T07:12:49.867630Z",
+  "created": "2027-01-01T11:49:12.730531Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T07:12:49.867864Z",
+  "last_modified": "2027-01-01T11:49:12.730531Z",
   "mimetype": null,
   "name": "state",
   "path": "jupyterlite_contents/api/gallery/structures/state",

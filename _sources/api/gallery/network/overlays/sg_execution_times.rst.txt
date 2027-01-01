@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:04.797** total execution time for 3 files **from api/gallery/network/overlays**:
+**00:05.540** total execution time for 3 files **from api/gallery/network/overlays**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_network_overlays_plot_01_kademlia.py` (``plot_01_kademlia.py``)
-     - 00:04.153
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_overlays_plot_03_eclipse_attack.py` (``plot_03_eclipse_attack.py``)
-     - 00:00.474
+     - 00:04.813
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_overlays_plot_02_sybil_attack.py` (``plot_02_sybil_attack.py``)
-     - 00:00.170
+     - 00:00.367
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_overlays_plot_03_eclipse_attack.py` (``plot_03_eclipse_attack.py``)
+     - 00:00.359
      - 0.0

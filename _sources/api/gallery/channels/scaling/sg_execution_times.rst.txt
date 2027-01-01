@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.586** total execution time for 4 files **from api/gallery/channels/scaling**:
+**00:02.179** total execution time for 4 files **from api/gallery/channels/scaling**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_channels_scaling_plot_02_omniledger_sharding.py` (``plot_02_omniledger_sharding.py``)
-     - 00:01.386
+     - 00:01.078
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_scaling_plot_01_plasma_exit_games.py` (``plot_01_plasma_exit_games.py``)
-     - 00:00.567
+     - 00:00.512
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_scaling_plot_03_zk_rollups.py` (``plot_03_zk_rollups.py``)
-     - 00:00.407
+     - 00:00.346
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_scaling_plot_04_optimistic_rollups.py` (``plot_04_optimistic_rollups.py``)
-     - 00:00.226
+     - 00:00.243
      - 0.0

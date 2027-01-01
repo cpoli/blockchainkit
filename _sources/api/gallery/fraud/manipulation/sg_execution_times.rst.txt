@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.484** total execution time for 3 files **from api/gallery/fraud/manipulation**:
+**00:01.553** total execution time for 3 files **from api/gallery/fraud/manipulation**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_fraud_manipulation_plot_03_nft_wash_trading.py` (``plot_03_nft_wash_trading.py``)
-     - 00:01.184
+     - 00:00.966
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fraud_manipulation_plot_02_pump_and_dump.py` (``plot_02_pump_and_dump.py``)
-     - 00:00.202
+     - 00:00.354
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fraud_manipulation_plot_01_willy_bot_price_manipulation.py` (``plot_01_willy_bot_price_manipulation.py``)
-     - 00:00.098
+     - 00:00.234
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.075** total execution time for 2 files **from api/gallery/vm/contracts**:
+**00:00.134** total execution time for 2 files **from api/gallery/vm/contracts**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_vm_contracts_plot_01_vending_machine.py` (``plot_01_vending_machine.py``)
-     - 00:00.049
+     - 00:00.083
      - 0.0
    * - :ref:`sphx_glr_api_gallery_vm_contracts_plot_02_bytecode_verification.py` (``plot_02_bytecode_verification.py``)
-     - 00:00.026
+     - 00:00.051
      - 0.0

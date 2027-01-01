@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.390** total execution time for 3 files **from api/gallery/economics/mev**:
+**00:01.763** total execution time for 3 files **from api/gallery/economics/mev**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_economics_mev_plot_03_mev_boost_pbs.py` (``plot_03_mev_boost_pbs.py``)
-     - 00:00.985
+     - 00:01.138
      - 0.0
    * - :ref:`sphx_glr_api_gallery_economics_mev_plot_01_flash_boys_gas_auctions.py` (``plot_01_flash_boys_gas_auctions.py``)
-     - 00:00.219
+     - 00:00.339
      - 0.0
    * - :ref:`sphx_glr_api_gallery_economics_mev_plot_02_sandwich_attacks.py` (``plot_02_sandwich_attacks.py``)
-     - 00:00.187
+     - 00:00.286
      - 0.0

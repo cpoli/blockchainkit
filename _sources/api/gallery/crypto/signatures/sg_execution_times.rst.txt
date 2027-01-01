@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.345** total execution time for 5 files **from api/gallery/crypto/signatures**:
+**00:00.688** total execution time for 5 files **from api/gallery/crypto/signatures**:
 
 .. container::
 
@@ -32,18 +32,18 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_05_musig.py` (``plot_05_musig.py``)
-     - 00:00.574
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_03_schnorr_signatures.py` (``plot_03_schnorr_signatures.py``)
-     - 00:00.433
+     - 00:00.221
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_05_musig.py` (``plot_05_musig.py``)
+     - 00:00.196
      - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_04_nonce_reuse.py` (``plot_04_nonce_reuse.py``)
-     - 00:00.177
+     - 00:00.115
      - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_02_fiat_shamir.py` (``plot_02_fiat_shamir.py``)
-     - 00:00.102
+     - 00:00.093
      - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_signatures_plot_01_zero_knowledge.py` (``plot_01_zero_knowledge.py``)
-     - 00:00.057
+     - 00:00.062
      - 0.0

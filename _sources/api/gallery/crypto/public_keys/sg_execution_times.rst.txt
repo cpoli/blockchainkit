@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.272** total execution time for 3 files **from api/gallery/crypto/public_keys**:
+**00:00.558** total execution time for 3 files **from api/gallery/crypto/public_keys**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_crypto_public_keys_plot_01_merkle_puzzles.py` (``plot_01_merkle_puzzles.py``)
-     - 00:00.995
+     - 00:00.386
      - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_public_keys_plot_02_diffie_hellman.py` (``plot_02_diffie_hellman.py``)
-     - 00:00.151
+     - 00:00.103
      - 0.0
    * - :ref:`sphx_glr_api_gallery_crypto_public_keys_plot_03_rsa.py` (``plot_03_rsa.py``)
-     - 00:00.126
+     - 00:00.069
      - 0.0

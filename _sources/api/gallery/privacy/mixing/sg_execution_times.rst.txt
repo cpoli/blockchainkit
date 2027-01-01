@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.061** total execution time for 3 files **from api/gallery/privacy/mixing**:
+**00:00.844** total execution time for 3 files **from api/gallery/privacy/mixing**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_privacy_mixing_plot_03_tornado_cash.py` (``plot_03_tornado_cash.py``)
-     - 00:00.726
+     - 00:00.624
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_mixing_plot_02_tumblebit.py` (``plot_02_tumblebit.py``)
-     - 00:00.249
+     - 00:00.116
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_mixing_plot_01_coinjoin.py` (``plot_01_coinjoin.py``)
-     - 00:00.085
+     - 00:00.103
      - 0.0

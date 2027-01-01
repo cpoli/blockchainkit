@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.689** total execution time for 3 files **from api/gallery/fraud/schemes**:
+**00:00.711** total execution time for 3 files **from api/gallery/fraud/schemes**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_fraud_schemes_plot_03_bitconnect_lending_ponzi.py` (``plot_03_bitconnect_lending_ponzi.py``)
-     - 00:00.392
+     - 00:00.403
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fraud_schemes_plot_01_ponzi_scheme.py` (``plot_01_ponzi_scheme.py``)
-     - 00:00.187
+     - 00:00.219
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fraud_schemes_plot_02_bartoletti_ponzi_contracts.py` (``plot_02_bartoletti_ponzi_contracts.py``)
-     - 00:00.110
+     - 00:00.089
      - 0.0
