@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.585532Z",
+      "created": "2027-01-01T07:12:43.900634Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.585532Z",
+      "last_modified": "2027-01-01T07:12:43.900634Z",
       "mimetype": null,
       "name": "plot_01_bloom_filter.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/bloom/plot_01_bloom_filter.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.435733Z",
+  "created": "2027-01-01T07:12:49.863732Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.435802Z",
+  "last_modified": "2027-01-01T07:12:49.863813Z",
   "mimetype": null,
   "name": "bloom",
   "path": "jupyterlite_contents/api/gallery/structures/bloom",

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:03.883** total execution time for 6 files **from api/gallery/channels/payment_channels**:
+**00:10.486** total execution time for 6 files **from api/gallery/channels/payment_channels**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_03_lightning_revocation.py` (``plot_03_lightning_revocation.py``)
-     - 00:01.485
+     - 00:03.620
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_05_eltoo.py` (``plot_05_eltoo.py``)
-     - 00:01.009
+     - 00:02.505
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_01_spilman_channels.py` (``plot_01_spilman_channels.py``)
-     - 00:00.808
+     - 00:02.213
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_06_pisa_watchtowers.py` (``plot_06_pisa_watchtowers.py``)
-     - 00:00.356
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_04_sprites_state_channels.py` (``plot_04_sprites_state_channels.py``)
-     - 00:00.113
+     - 00:01.145
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_02_duplex_channels.py` (``plot_02_duplex_channels.py``)
-     - 00:00.112
+     - 00:00.705
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_channels_payment_channels_plot_04_sprites_state_channels.py` (``plot_04_sprites_state_channels.py``)
+     - 00:00.297
      - 0.0

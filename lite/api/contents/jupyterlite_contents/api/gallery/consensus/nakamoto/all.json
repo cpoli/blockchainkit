@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.570176Z",
+      "created": "2027-01-01T07:12:43.867225Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.570176Z",
+      "last_modified": "2027-01-01T07:12:43.867225Z",
       "mimetype": null,
       "name": "plot_02_ghost.ipynb",
       "path": "jupyterlite_contents/api/gallery/consensus/nakamoto/plot_02_ghost.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.570053Z",
+      "created": "2027-01-01T07:12:43.866775Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.570053Z",
+      "last_modified": "2027-01-01T07:12:43.866775Z",
       "mimetype": null,
       "name": "plot_01_longest_chain.ipynb",
       "path": "jupyterlite_contents/api/gallery/consensus/nakamoto/plot_01_longest_chain.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.403933Z",
+  "created": "2027-01-01T07:12:49.819494Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.404216Z",
+  "last_modified": "2027-01-01T07:12:49.819936Z",
   "mimetype": null,
   "name": "nakamoto",
   "path": "jupyterlite_contents/api/gallery/consensus/nakamoto",

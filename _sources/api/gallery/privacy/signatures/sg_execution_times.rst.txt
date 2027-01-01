@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.138** total execution time for 3 files **from api/gallery/privacy/signatures**:
+**00:00.359** total execution time for 3 files **from api/gallery/privacy/signatures**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_privacy_signatures_plot_01_ring_signatures.py` (``plot_01_ring_signatures.py``)
-     - 00:00.055
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_signatures_plot_03_cryptonote_stealth_addresses.py` (``plot_03_cryptonote_stealth_addresses.py``)
-     - 00:00.048
+     - 00:00.154
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_signatures_plot_01_ring_signatures.py` (``plot_01_ring_signatures.py``)
+     - 00:00.132
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_signatures_plot_02_linkable_ring_signatures.py` (``plot_02_linkable_ring_signatures.py``)
-     - 00:00.034
+     - 00:00.074
      - 0.0

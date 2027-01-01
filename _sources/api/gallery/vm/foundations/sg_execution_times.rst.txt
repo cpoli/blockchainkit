@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.998** total execution time for 6 files **from api/gallery/vm/foundations**:
+**00:03.061** total execution time for 6 files **from api/gallery/vm/foundations**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_04_busy_beaver.py` (``plot_04_busy_beaver.py``)
-     - 00:01.029
+     - 00:01.517
      - 0.0
    * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_02_halting_problem.py` (``plot_02_halting_problem.py``)
-     - 00:00.793
+     - 00:01.211
      - 0.0
    * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_01_reverse_polish.py` (``plot_01_reverse_polish.py``)
-     - 00:00.061
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_03_hardware_stack.py` (``plot_03_hardware_stack.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_06_forth.py` (``plot_06_forth.py``)
-     - 00:00.037
+     - 00:00.124
      - 0.0
    * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_05_structured_programming.py` (``plot_05_structured_programming.py``)
-     - 00:00.034
+     - 00:00.087
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_03_hardware_stack.py` (``plot_03_hardware_stack.py``)
+     - 00:00.077
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_vm_foundations_plot_06_forth.py` (``plot_06_forth.py``)
+     - 00:00.044
      - 0.0

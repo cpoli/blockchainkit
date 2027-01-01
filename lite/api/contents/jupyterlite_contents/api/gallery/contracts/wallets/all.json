@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.572996Z",
+      "created": "2027-01-01T07:12:43.871628Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.572996Z",
+      "last_modified": "2027-01-01T07:12:43.871628Z",
       "mimetype": null,
       "name": "plot_02_parity_library_freeze.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/wallets/plot_02_parity_library_freeze.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.572880Z",
+      "created": "2027-01-01T07:12:43.871512Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.572880Z",
+      "last_modified": "2027-01-01T07:12:43.871512Z",
       "mimetype": null,
       "name": "plot_01_parity_multisig_hack.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/wallets/plot_01_parity_multisig_hack.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.409298Z",
+  "created": "2027-01-01T07:12:49.828905Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.409576Z",
+  "last_modified": "2027-01-01T07:12:49.829271Z",
   "mimetype": null,
   "name": "wallets",
   "path": "jupyterlite_contents/api/gallery/contracts/wallets",

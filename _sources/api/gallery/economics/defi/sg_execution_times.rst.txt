@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.242** total execution time for 3 files **from api/gallery/economics/defi**:
+**00:00.486** total execution time for 3 files **from api/gallery/economics/defi**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_economics_defi_plot_03_bzx_oracle_manipulation.py` (``plot_03_bzx_oracle_manipulation.py``)
-     - 00:00.119
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_economics_defi_plot_02_uniswap_impermanent_loss.py` (``plot_02_uniswap_impermanent_loss.py``)
-     - 00:00.077
+     - 00:00.291
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_economics_defi_plot_03_bzx_oracle_manipulation.py` (``plot_03_bzx_oracle_manipulation.py``)
+     - 00:00.146
      - 0.0
    * - :ref:`sphx_glr_api_gallery_economics_defi_plot_01_dai_liquidation.py` (``plot_01_dai_liquidation.py``)
-     - 00:00.045
+     - 00:00.049
      - 0.0

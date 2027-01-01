@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.319** total execution time for 4 files **from api/gallery/wallets/custody**:
+**00:03.597** total execution time for 4 files **from api/gallery/wallets/custody**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_wallets_custody_plot_02_threshold_ecdsa.py` (``plot_02_threshold_ecdsa.py``)
-     - 00:00.999
+     - 00:02.723
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_custody_plot_01_p2sh_multisig.py` (``plot_01_p2sh_multisig.py``)
-     - 00:00.140
+     - 00:00.377
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_custody_plot_04_erc4337_account_abstraction.py` (``plot_04_erc4337_account_abstraction.py``)
-     - 00:00.108
+     - 00:00.309
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_custody_plot_03_social_recovery_wallets.py` (``plot_03_social_recovery_wallets.py``)
-     - 00:00.072
+     - 00:00.188
      - 0.0

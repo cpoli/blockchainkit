@@ -455,12 +455,15 @@ pre-commit<span class="w"> </span>install
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>ruff<span class="w"> </span>check<span class="w"> </span>.
 ruff<span class="w"> </span>format<span class="w"> </span>--check<span class="w"> </span>.
 mypy
-pytest<span class="w"> </span>--cov<span class="o">=</span>blockchainkit<span class="w"> </span>--cov-branch<span class="w"> </span>--cov-report<span class="o">=</span>term-missing
-pytest<span class="w"> </span>--doctest-modules<span class="w"> </span>blockchainkit<span class="w"> </span>--ignore-glob<span class="o">=</span><span class="s2">"*/tests/*"</span>
+pytest<span class="w"> </span>-n<span class="w"> </span>auto<span class="w"> </span>--dist<span class="w"> </span>worksteal<span class="w"> </span>--cov<span class="o">=</span>blockchainkit<span class="w"> </span>--cov-branch<span class="w"> </span>--cov-report<span class="o">=</span>term-missing
+pytest<span class="w"> </span>-n<span class="w"> </span>auto<span class="w"> </span>--dist<span class="w"> </span>worksteal<span class="w"> </span>--doctest-modules<span class="w"> </span>blockchainkit<span class="w"> </span>--ignore-glob<span class="o">=</span><span class="s2">"*/tests/*"</span>
 <span class="nb">cd</span><span class="w"> </span>docs<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nv">MPLBACKEND</span><span class="o">=</span>Agg<span class="w"> </span>make<span class="w"> </span>html<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nv">MPLBACKEND</span><span class="o">=</span>Agg<span class="w"> </span>make<span class="w"> </span>doctest<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">cd</span><span class="w"> </span>..
 python<span class="w"> </span>-m<span class="w"> </span>build
 </pre></div>
 </div>
+<p>The docs build executes only new examples and those that ran code you have since
+changed; the others keep their saved plots (<code class="docutils literal notranslate"><span class="pre">docs/gallery_cache.py</span></code>). Delete
+<code class="docutils literal notranslate"><span class="pre">docs/source/api/gallery</span></code> to run them all.</p>
 <p>Coverage runs must reach 100% for statements and branches across all package
 modules. <code class="docutils literal notranslate"><span class="pre">pyproject.toml</span></code> enforces this threshold for the CI coverage command.
 Add meaningful boundary and failure tests; do not exclude code to meet the target.</p>
@@ -490,12 +493,13 @@ laws, or failure behavior rather than merely asserting the function returns.</p>
 <section id="examples">
 <h3>Examples<a class="headerlink" href="#examples" title="Link to this heading">#</a></h3>
 <p>Examples live in <code class="docutils literal notranslate"><span class="pre">examples/&lt;subpackage&gt;/&lt;topic&gt;/plot_NN_&lt;name&gt;.py</span></code>, and each
-topic folder has a <code class="docutils literal notranslate"><span class="pre">README.rst</span></code> header. Sphinx-Gallery runs every script during
-the docs build and offers each one as a downloadable notebook and a JupyterLite
-launch, so the script is the single source of truth. Separate explanation and
-code with <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">%%</span></code> cells. Use fixed simulation seeds, small bounded searches,
-assertions of the expected result, a “What to look for” section, and an
-exercise. Plot with the subpackage’s <code class="docutils literal notranslate"><span class="pre">visualizers</span></code> where one fits.</p>
+topic folder has a <code class="docutils literal notranslate"><span class="pre">README.rst</span></code> header. Sphinx-Gallery runs new and affected
+scripts during the docs build and offers each one as a downloadable notebook and
+a JupyterLite launch, so the script is the single source of truth. Separate
+explanation and code with <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">%%</span></code> cells. Use fixed simulation seeds, small
+bounded searches, assertions of the expected result, a “What to look for”
+section, and an exercise. Plot with the subpackage’s <code class="docutils literal notranslate"><span class="pre">visualizers</span></code> where one
+fits.</p>
 </section>
 <section id="protocol-changes">
 <h3>Protocol changes<a class="headerlink" href="#protocol-changes" title="Link to this heading">#</a></h3>

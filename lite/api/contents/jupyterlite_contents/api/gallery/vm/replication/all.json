@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.588929Z",
+      "created": "2027-01-01T07:12:43.908010Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.588929Z",
+      "last_modified": "2027-01-01T07:12:43.908010Z",
       "mimetype": null,
       "name": "plot_02_atomic_transactions.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/replication/plot_02_atomic_transactions.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.588810Z",
+      "created": "2027-01-01T07:12:43.907851Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.588810Z",
+      "last_modified": "2027-01-01T07:12:43.907851Z",
       "mimetype": null,
       "name": "plot_01_state_machine_replication.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/replication/plot_01_state_machine_replication.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.442101Z",
+  "created": "2027-01-01T07:12:49.873509Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.442386Z",
+  "last_modified": "2027-01-01T07:12:49.873869Z",
   "mimetype": null,
   "name": "replication",
   "path": "jupyterlite_contents/api/gallery/vm/replication",

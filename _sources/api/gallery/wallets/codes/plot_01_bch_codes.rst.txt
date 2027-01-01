@@ -166,7 +166,7 @@ A worked solution is in :doc:`/exercises/wallets`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.072 seconds)
+   **Total running time of the script:** (0 minutes 0.165 seconds)
 
 
 .. _sphx_glr_download_api_gallery_wallets_codes_plot_01_bch_codes.py:

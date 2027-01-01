@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.589685Z",
+      "created": "2027-01-01T07:12:43.908962Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.589685Z",
+      "last_modified": "2027-01-01T07:12:43.908962Z",
       "mimetype": null,
       "name": "plot_01_bch_codes.ipynb",
       "path": "jupyterlite_contents/api/gallery/wallets/codes/plot_01_bch_codes.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.589815Z",
+      "created": "2027-01-01T07:12:43.909087Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.589815Z",
+      "last_modified": "2027-01-01T07:12:43.909087Z",
       "mimetype": null,
       "name": "plot_02_verhoeff_check_digit.ipynb",
       "path": "jupyterlite_contents/api/gallery/wallets/codes/plot_02_verhoeff_check_digit.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.443721Z",
+  "created": "2027-01-01T07:12:49.875767Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.443992Z",
+  "last_modified": "2027-01-01T07:12:49.876285Z",
   "mimetype": null,
   "name": "codes",
   "path": "jupyterlite_contents/api/gallery/wallets/codes",

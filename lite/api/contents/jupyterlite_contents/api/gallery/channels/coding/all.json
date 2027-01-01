@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.567191Z",
+      "created": "2027-01-01T07:12:43.863776Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.567191Z",
+      "last_modified": "2027-01-01T07:12:43.863776Z",
       "mimetype": null,
       "name": "plot_02_data_availability_sampling.ipynb",
       "path": "jupyterlite_contents/api/gallery/channels/coding/plot_02_data_availability_sampling.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.567026Z",
+      "created": "2027-01-01T07:12:43.863583Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.567026Z",
+      "last_modified": "2027-01-01T07:12:43.863583Z",
       "mimetype": null,
       "name": "plot_01_reed_solomon.ipynb",
       "path": "jupyterlite_contents/api/gallery/channels/coding/plot_01_reed_solomon.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.398138Z",
+  "created": "2027-01-01T07:12:49.810425Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.398557Z",
+  "last_modified": "2027-01-01T07:12:49.811111Z",
   "mimetype": null,
   "name": "coding",
   "path": "jupyterlite_contents/api/gallery/channels/coding",

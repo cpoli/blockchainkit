@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:03.606** total execution time for 3 files **from api/gallery/network/graphs**:
+**00:05.246** total execution time for 3 files **from api/gallery/network/graphs**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_network_graphs_plot_01_random_graphs.py` (``plot_01_random_graphs.py``)
-     - 00:02.390
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_graphs_plot_02_small_world.py` (``plot_02_small_world.py``)
-     - 00:00.639
+     - 00:03.534
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_graphs_plot_03_scale_free.py` (``plot_03_scale_free.py``)
-     - 00:00.578
+     - 00:00.907
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_graphs_plot_02_small_world.py` (``plot_02_small_world.py``)
+     - 00:00.805
      - 0.0

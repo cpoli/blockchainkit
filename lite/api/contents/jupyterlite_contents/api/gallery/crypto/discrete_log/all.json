@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.573714Z",
+      "created": "2027-01-01T07:12:43.872376Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.573714Z",
+      "last_modified": "2027-01-01T07:12:43.872376Z",
       "mimetype": null,
       "name": "plot_02_pohlig_hellman.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/discrete_log/plot_02_pohlig_hellman.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.573594Z",
+      "created": "2027-01-01T07:12:43.872252Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.573594Z",
+      "last_modified": "2027-01-01T07:12:43.872252Z",
       "mimetype": null,
       "name": "plot_01_baby_step_giant_step.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/discrete_log/plot_01_baby_step_giant_step.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.410747Z",
+  "created": "2027-01-01T07:12:49.831216Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.411021Z",
+  "last_modified": "2027-01-01T07:12:49.831618Z",
   "mimetype": null,
   "name": "discrete_log",
   "path": "jupyterlite_contents/api/gallery/crypto/discrete_log",

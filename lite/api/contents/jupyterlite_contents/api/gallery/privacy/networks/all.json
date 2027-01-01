@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.583200Z",
+      "created": "2027-01-01T07:12:43.893735Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.583200Z",
+      "last_modified": "2027-01-01T07:12:43.893735Z",
       "mimetype": null,
       "name": "plot_02_tor_onion_routing.ipynb",
       "path": "jupyterlite_contents/api/gallery/privacy/networks/plot_02_tor_onion_routing.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.583082Z",
+      "created": "2027-01-01T07:12:43.893326Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.583082Z",
+      "last_modified": "2027-01-01T07:12:43.893326Z",
       "mimetype": null,
       "name": "plot_01_chaum_mix_nets.ipynb",
       "path": "jupyterlite_contents/api/gallery/privacy/networks/plot_01_chaum_mix_nets.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.430870Z",
+  "created": "2027-01-01T07:12:49.856525Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.431176Z",
+  "last_modified": "2027-01-01T07:12:49.856864Z",
   "mimetype": null,
   "name": "networks",
   "path": "jupyterlite_contents/api/gallery/privacy/networks",

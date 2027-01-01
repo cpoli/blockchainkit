@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.107** total execution time for 2 files **from api/gallery/contracts/foundations**:
+**00:00.191** total execution time for 2 files **from api/gallery/contracts/foundations**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_contracts_foundations_plot_01_ricardian_contracts.py` (``plot_01_ricardian_contracts.py``)
-     - 00:00.064
+     - 00:00.099
      - 0.0
    * - :ref:`sphx_glr_api_gallery_contracts_foundations_plot_02_capabilities.py` (``plot_02_capabilities.py``)
-     - 00:00.043
+     - 00:00.092
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.170** total execution time for 3 files **from api/gallery/proofs/pcp**:
+**00:02.192** total execution time for 3 files **from api/gallery/proofs/pcp**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_proofs_pcp_plot_03_micali_cs_proofs.py` (``plot_03_micali_cs_proofs.py``)
-     - 00:00.796
+     - 00:01.575
      - 0.0
    * - :ref:`sphx_glr_api_gallery_proofs_pcp_plot_01_pcp_theorem.py` (``plot_01_pcp_theorem.py``)
-     - 00:00.223
+     - 00:00.414
      - 0.0
    * - :ref:`sphx_glr_api_gallery_proofs_pcp_plot_02_kilian_arguments.py` (``plot_02_kilian_arguments.py``)
-     - 00:00.151
+     - 00:00.203
      - 0.0

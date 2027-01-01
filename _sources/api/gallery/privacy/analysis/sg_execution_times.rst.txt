@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.216** total execution time for 3 files **from api/gallery/privacy/analysis**:
+**00:00.815** total execution time for 3 files **from api/gallery/privacy/analysis**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_privacy_analysis_plot_03_monero_traceability.py` (``plot_03_monero_traceability.py``)
-     - 00:00.081
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_analysis_plot_02_fistful_of_bitcoins_clustering.py` (``plot_02_fistful_of_bitcoins_clustering.py``)
-     - 00:00.079
+     - 00:00.368
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_analysis_plot_03_monero_traceability.py` (``plot_03_monero_traceability.py``)
+     - 00:00.327
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_analysis_plot_01_k_anonymity_anonymity_sets.py` (``plot_01_k_anonymity_anonymity_sets.py``)
-     - 00:00.055
+     - 00:00.120
      - 0.0

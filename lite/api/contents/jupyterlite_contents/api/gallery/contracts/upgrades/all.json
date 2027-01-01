@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.572006Z",
+      "created": "2027-01-01T07:12:43.870595Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.572006Z",
+      "last_modified": "2027-01-01T07:12:43.870595Z",
       "mimetype": null,
       "name": "plot_01_proxy_storage_collision.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/upgrades/plot_01_proxy_storage_collision.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.572123Z",
+      "created": "2027-01-01T07:12:43.870721Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.572123Z",
+      "last_modified": "2027-01-01T07:12:43.870721Z",
       "mimetype": null,
       "name": "plot_02_create2_counterfactual.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/upgrades/plot_02_create2_counterfactual.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.407775Z",
+  "created": "2027-01-01T07:12:49.825769Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.408044Z",
+  "last_modified": "2027-01-01T07:12:49.826154Z",
   "mimetype": null,
   "name": "upgrades",
   "path": "jupyterlite_contents/api/gallery/contracts/upgrades",

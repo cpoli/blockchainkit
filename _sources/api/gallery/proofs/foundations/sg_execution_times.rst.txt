@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.910** total execution time for 3 files **from api/gallery/proofs/foundations**:
+**00:04.320** total execution time for 3 files **from api/gallery/proofs/foundations**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_proofs_foundations_plot_02_sumcheck.py` (``plot_02_sumcheck.py``)
-     - 00:01.609
+     - 00:03.604
      - 0.0
    * - :ref:`sphx_glr_api_gallery_proofs_foundations_plot_01_schwartz_zippel.py` (``plot_01_schwartz_zippel.py``)
-     - 00:00.230
+     - 00:00.518
      - 0.0
    * - :ref:`sphx_glr_api_gallery_proofs_foundations_plot_03_ip_pspace.py` (``plot_03_ip_pspace.py``)
-     - 00:00.071
+     - 00:00.197
      - 0.0

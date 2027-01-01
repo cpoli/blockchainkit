@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.589045Z",
+      "created": "2027-01-01T07:12:43.908145Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.589045Z",
+      "last_modified": "2027-01-01T07:12:43.908145Z",
       "mimetype": null,
       "name": "plot_01_p2pkh.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/script/plot_01_p2pkh.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.589171Z",
+      "created": "2027-01-01T07:12:43.908309Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.589171Z",
+      "last_modified": "2027-01-01T07:12:43.908309Z",
       "mimetype": null,
       "name": "plot_02_htlc.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/script/plot_02_htlc.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.442574Z",
+  "created": "2027-01-01T07:12:49.874092Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.442843Z",
+  "last_modified": "2027-01-01T07:12:49.874419Z",
   "mimetype": null,
   "name": "script",
   "path": "jupyterlite_contents/api/gallery/vm/script",

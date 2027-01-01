@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.169** total execution time for 2 files **from api/gallery/channels/coding**:
+**00:00.453** total execution time for 2 files **from api/gallery/channels/coding**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_channels_coding_plot_01_reed_solomon.py` (``plot_01_reed_solomon.py``)
-     - 00:00.092
+     - 00:00.240
      - 0.0
    * - :ref:`sphx_glr_api_gallery_channels_coding_plot_02_data_availability_sampling.py` (``plot_02_data_availability_sampling.py``)
-     - 00:00.077
+     - 00:00.213
      - 0.0

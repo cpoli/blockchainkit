@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.546** total execution time for 4 files **from api/gallery/structures/merkle**:
+**00:01.348** total execution time for 4 files **from api/gallery/structures/merkle**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_structures_merkle_plot_01_merkle_proofs.py` (``plot_01_merkle_proofs.py``)
-     - 00:00.261
+     - 00:00.682
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structures_merkle_plot_03_consistency_proofs.py` (``plot_03_consistency_proofs.py``)
-     - 00:00.174
+     - 00:00.385
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structures_merkle_plot_04_mountain_ranges.py` (``plot_04_mountain_ranges.py``)
-     - 00:00.066
+     - 00:00.195
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structures_merkle_plot_02_duplicate_leaf.py` (``plot_02_duplicate_leaf.py``)
-     - 00:00.044
+     - 00:00.085
      - 0.0

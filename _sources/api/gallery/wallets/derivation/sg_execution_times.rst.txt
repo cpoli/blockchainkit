@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.233** total execution time for 3 files **from api/gallery/wallets/derivation**:
+**00:02.778** total execution time for 3 files **from api/gallery/wallets/derivation**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_wallets_derivation_plot_03_bip44_derivation_paths.py` (``plot_03_bip44_derivation_paths.py``)
-     - 00:00.994
+     - 00:02.191
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_derivation_plot_02_bip39_mnemonic_seed_phrases.py` (``plot_02_bip39_mnemonic_seed_phrases.py``)
-     - 00:00.129
+     - 00:00.310
      - 0.0
    * - :ref:`sphx_glr_api_gallery_wallets_derivation_plot_01_bip32_hd_wallets.py` (``plot_01_bip32_hd_wallets.py``)
-     - 00:00.110
+     - 00:00.277
      - 0.0

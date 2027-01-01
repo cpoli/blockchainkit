@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.578166Z",
+      "created": "2027-01-01T07:12:43.881148Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.578166Z",
+      "last_modified": "2027-01-01T07:12:43.881148Z",
       "mimetype": null,
       "name": "plot_01_ice_phishing_approvals.ipynb",
       "path": "jupyterlite_contents/api/gallery/fraud/phishing/plot_01_ice_phishing_approvals.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.578278Z",
+      "created": "2027-01-01T07:12:43.881454Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.578278Z",
+      "last_modified": "2027-01-01T07:12:43.881454Z",
       "mimetype": null,
       "name": "plot_02_address_poisoning.ipynb",
       "path": "jupyterlite_contents/api/gallery/fraud/phishing/plot_02_address_poisoning.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.421205Z",
+  "created": "2027-01-01T07:12:49.843031Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.421483Z",
+  "last_modified": "2027-01-01T07:12:49.843464Z",
   "mimetype": null,
   "name": "phishing",
   "path": "jupyterlite_contents/api/gallery/fraud/phishing",

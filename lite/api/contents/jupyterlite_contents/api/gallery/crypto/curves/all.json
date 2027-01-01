@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:52:38.573482Z",
+      "created": "2027-01-01T07:12:43.872133Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:52:38.573482Z",
+      "last_modified": "2027-01-01T07:12:43.872133Z",
       "mimetype": null,
       "name": "plot_01_elliptic_curves.ipynb",
       "path": "jupyterlite_contents/api/gallery/crypto/curves/plot_01_elliptic_curves.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:52:41.410496Z",
+  "created": "2027-01-01T07:12:49.830762Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:52:41.410567Z",
+  "last_modified": "2027-01-01T07:12:49.830837Z",
   "mimetype": null,
   "name": "curves",
   "path": "jupyterlite_contents/api/gallery/crypto/curves",

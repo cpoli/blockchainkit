@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.302** total execution time for 5 files **from api/gallery/contracts/verification**:
+**00:00.630** total execution time for 5 files **from api/gallery/contracts/verification**:
 
 .. container::
 
@@ -33,17 +33,17 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_01_floyd_hoare.py` (``plot_01_floyd_hoare.py``)
-     - 00:00.123
+     - 00:00.272
      - 0.0
    * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_05_echidna_fuzzing.py` (``plot_05_echidna_fuzzing.py``)
-     - 00:00.069
+     - 00:00.174
      - 0.0
    * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_04_oyente.py` (``plot_04_oyente.py``)
-     - 00:00.046
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_02_symbolic_execution.py` (``plot_02_symbolic_execution.py``)
-     - 00:00.034
+     - 00:00.074
      - 0.0
    * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_03_design_by_contract.py` (``plot_03_design_by_contract.py``)
-     - 00:00.030
+     - 00:00.057
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_contracts_verification_plot_02_symbolic_execution.py` (``plot_02_symbolic_execution.py``)
+     - 00:00.053
      - 0.0
