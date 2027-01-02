@@ -40,7 +40,7 @@ cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest
 python -m build
 ```
 
-CI: `.github/workflows/ci.yml` runs lint, tests on Python 3.10-3.15, the package build (`twine check`, no tests in the wheel), and mypy; `docs.yml` runs the HTML and doctest builds from the last passing build's cache. `release.yml` runs on a `vX.Y.Z` tag: the tag must match `__version__`, CITATION.cff's `version` and a `## [X.Y.Z] - date` CHANGELOG section; it publishes to PyPI (trusted publisher, environment `pypi`), creates the GitHub Release, and deploys the docs to gh-pages. A push or PR runs only the affected tests (`docs/affected_tests.py`), on Linux; the full suite, with coverage and on macOS too, runs nightly and before a release.
+CI: `.github/workflows/ci.yml` runs lint, tests on Python 3.10 and 3.15, the package build (`twine check`, no tests in the wheel), and mypy; `docs.yml` runs the HTML and doctest builds from the last passing build's cache. `release.yml` runs on a `vX.Y.Z` tag: the tag must match `__version__`, CITATION.cff's `version` and a `## [X.Y.Z] - date` CHANGELOG section; it publishes to PyPI (trusted publisher, environment `pypi`), creates the GitHub Release, and deploys the docs to gh-pages. A push or PR runs only the affected tests (`docs/affected_tests.py`), on Linux; the full suite, with coverage and on macOS too, runs nightly and before a release.
 
 ## Architecture
 
