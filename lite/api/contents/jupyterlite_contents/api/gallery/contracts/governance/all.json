@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T11:49:12.683522Z",
+      "created": "2027-01-02T14:58:45.626851Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T11:49:09.144301Z",
+      "last_modified": "2027-01-02T14:58:42.093980Z",
       "mimetype": null,
       "name": "plot_01_beanstalk_flash_loan.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/governance/plot_01_beanstalk_flash_loan.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T11:49:12.683522Z",
+  "created": "2027-01-02T14:58:45.626851Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T11:49:12.683522Z",
+  "last_modified": "2027-01-02T14:58:45.626851Z",
   "mimetype": null,
   "name": "governance",
   "path": "jupyterlite_contents/api/gallery/contracts/governance",

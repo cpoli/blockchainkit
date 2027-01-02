@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T11:49:12.683086Z",
+      "created": "2027-01-02T14:58:45.626360Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T11:49:09.144052Z",
+      "last_modified": "2027-01-02T14:58:42.093754Z",
       "mimetype": null,
       "name": "plot_02_capabilities.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/foundations/plot_02_capabilities.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-01T11:49:12.682765Z",
+      "created": "2027-01-02T14:58:45.625962Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T11:49:09.143794Z",
+      "last_modified": "2027-01-02T14:58:42.093514Z",
       "mimetype": null,
       "name": "plot_01_ricardian_contracts.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/foundations/plot_01_ricardian_contracts.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T11:49:12.683086Z",
+  "created": "2027-01-02T14:58:45.626360Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T11:49:12.683086Z",
+  "last_modified": "2027-01-02T14:58:45.626360Z",
   "mimetype": null,
   "name": "foundations",
   "path": "jupyterlite_contents/api/gallery/contracts/foundations",

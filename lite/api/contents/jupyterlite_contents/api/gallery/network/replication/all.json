@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T11:49:12.714885Z",
+      "created": "2027-01-02T14:58:45.658413Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T11:49:09.168489Z",
+      "last_modified": "2027-01-02T14:58:42.116783Z",
       "mimetype": null,
       "name": "plot_01_cap_theorem.ipynb",
       "path": "jupyterlite_contents/api/gallery/network/replication/plot_01_cap_theorem.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T11:49:12.714885Z",
+  "created": "2027-01-02T14:58:45.658413Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T11:49:12.714885Z",
+  "last_modified": "2027-01-02T14:58:45.658413Z",
   "mimetype": null,
   "name": "replication",
   "path": "jupyterlite_contents/api/gallery/network/replication",

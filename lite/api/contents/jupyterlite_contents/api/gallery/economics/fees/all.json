@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T11:49:12.700044Z",
+      "created": "2027-01-02T14:58:45.643857Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T11:49:09.156867Z",
+      "last_modified": "2027-01-02T14:58:42.105673Z",
       "mimetype": null,
       "name": "plot_01_eip1559_base_fee.ipynb",
       "path": "jupyterlite_contents/api/gallery/economics/fees/plot_01_eip1559_base_fee.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T11:49:12.700044Z",
+  "created": "2027-01-02T14:58:45.643857Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T11:49:12.700044Z",
+  "last_modified": "2027-01-02T14:58:45.643857Z",
   "mimetype": null,
   "name": "fees",
   "path": "jupyterlite_contents/api/gallery/economics/fees",
