@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.629020Z",
+      "created": "2027-01-02T16:52:34.022519Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.095337Z",
+      "last_modified": "2027-01-02T16:52:30.533710Z",
       "mimetype": null,
       "name": "plot_02_erc721_safe_transfers.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/tokens/plot_02_erc721_safe_transfers.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.628626Z",
+      "created": "2027-01-02T16:52:34.022222Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.095105Z",
+      "last_modified": "2027-01-02T16:52:30.533464Z",
       "mimetype": null,
       "name": "plot_01_erc20_approve_race.ipynb",
       "path": "jupyterlite_contents/api/gallery/contracts/tokens/plot_01_erc20_approve_race.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.629020Z",
+  "created": "2027-01-02T16:52:34.022519Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.629020Z",
+  "last_modified": "2027-01-02T16:52:34.022519Z",
   "mimetype": null,
   "name": "tokens",
   "path": "jupyterlite_contents/api/gallery/contracts/tokens",

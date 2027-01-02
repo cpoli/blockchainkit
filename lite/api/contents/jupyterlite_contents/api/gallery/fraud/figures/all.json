@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.646667Z",
+      "created": "2027-01-02T16:52:34.039166Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.107910Z",
+      "last_modified": "2027-01-02T16:52:30.545935Z",
       "mimetype": null,
       "name": "plot_01_benford_law.ipynb",
       "path": "jupyterlite_contents/api/gallery/fraud/figures/plot_01_benford_law.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.646667Z",
+  "created": "2027-01-02T16:52:34.039166Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.646667Z",
+  "last_modified": "2027-01-02T16:52:34.039166Z",
   "mimetype": null,
   "name": "figures",
   "path": "jupyterlite_contents/api/gallery/fraud/figures",

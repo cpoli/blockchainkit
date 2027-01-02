@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.675953Z",
+      "created": "2027-01-02T16:52:34.067302Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.130925Z",
+      "last_modified": "2027-01-02T16:52:30.566865Z",
       "mimetype": null,
       "name": "plot_01_vending_machine.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/contracts/plot_01_vending_machine.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.676269Z",
+      "created": "2027-01-02T16:52:34.067630Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.131214Z",
+      "last_modified": "2027-01-02T16:52:30.567094Z",
       "mimetype": null,
       "name": "plot_02_bytecode_verification.ipynb",
       "path": "jupyterlite_contents/api/gallery/vm/contracts/plot_02_bytecode_verification.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.676269Z",
+  "created": "2027-01-02T16:52:34.067466Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.676269Z",
+  "last_modified": "2027-01-02T16:52:34.067466Z",
   "mimetype": null,
   "name": "contracts",
   "path": "jupyterlite_contents/api/gallery/vm/contracts",

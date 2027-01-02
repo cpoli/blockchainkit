@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.670959Z",
+      "created": "2027-01-02T16:52:34.062654Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.127338Z",
+      "last_modified": "2027-01-02T16:52:30.563441Z",
       "mimetype": null,
       "name": "plot_01_double_entry.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/ledger/plot_01_double_entry.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.671327Z",
+      "created": "2027-01-02T16:52:34.062952Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.127616Z",
+      "last_modified": "2027-01-02T16:52:30.563851Z",
       "mimetype": null,
       "name": "plot_02_account_nonces.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/ledger/plot_02_account_nonces.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.671327Z",
+  "created": "2027-01-02T16:52:34.062952Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.671327Z",
+  "last_modified": "2027-01-02T16:52:34.062952Z",
   "mimetype": null,
   "name": "ledger",
   "path": "jupyterlite_contents/api/gallery/structures/ledger",

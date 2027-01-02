@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.674780Z",
+      "created": "2027-01-02T16:52:34.066163Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.130147Z",
+      "last_modified": "2027-01-02T16:52:30.566138Z",
       "mimetype": null,
       "name": "plot_01_malleability.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/transactions/plot_01_malleability.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.675129Z",
+      "created": "2027-01-02T16:52:34.066455Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.130409Z",
+      "last_modified": "2027-01-02T16:52:30.566375Z",
       "mimetype": null,
       "name": "plot_02_replay_protection.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/transactions/plot_02_replay_protection.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.675129Z",
+  "created": "2027-01-02T16:52:34.066455Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.675129Z",
+  "last_modified": "2027-01-02T16:52:34.066455Z",
   "mimetype": null,
   "name": "transactions",
   "path": "jupyterlite_contents/api/gallery/structures/transactions",

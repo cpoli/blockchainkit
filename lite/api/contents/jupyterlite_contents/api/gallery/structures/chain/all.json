@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.670127Z",
+      "created": "2027-01-02T16:52:34.061859Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.126626Z",
+      "last_modified": "2027-01-02T16:52:30.562949Z",
       "mimetype": null,
       "name": "plot_01_payment_lifecycle.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/chain/plot_01_payment_lifecycle.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.669708Z",
+  "created": "2027-01-02T16:52:34.061859Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.669708Z",
+  "last_modified": "2027-01-02T16:52:34.061859Z",
   "mimetype": null,
   "name": "chain",
   "path": "jupyterlite_contents/api/gallery/structures/chain",

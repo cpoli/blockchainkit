@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T14:58:45.675519Z",
+      "created": "2027-01-02T16:52:34.066863Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T14:58:42.130682Z",
+      "last_modified": "2027-01-02T16:52:30.566441Z",
       "mimetype": null,
       "name": "plot_01_utxo.ipynb",
       "path": "jupyterlite_contents/api/gallery/structures/utxo/plot_01_utxo.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T14:58:45.675519Z",
+  "created": "2027-01-02T16:52:34.066863Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T14:58:45.675519Z",
+  "last_modified": "2027-01-02T16:52:34.066863Z",
   "mimetype": null,
   "name": "utxo",
   "path": "jupyterlite_contents/api/gallery/structures/utxo",
